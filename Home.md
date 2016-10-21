@@ -6,6 +6,7 @@ Main page url will be redirected to http://www.pixiv.net/whitecube
 ### WhiteCube Token
 Required for API call.
 js_init = xpath("//input[@id='init-config']")
+
 Get it from `pixiv.context.token`
 
 ### Image Details 
