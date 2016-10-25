@@ -1,5 +1,15 @@
 # Search by Tag
-Endpoint = https://www.pixiv.net/rpc/whitecube/index.php?q=<tag_name&gt;&s_mode=s_tag_full&adult_mode=include&mode=whitecube_search&p=1&start_page=<start_page&gt;&tt=<token&gt;
+Endpoint = https://www.pixiv.net/rpc/whitecube/index.php?q=<tag_name&gt;&s_mode=<search_mode&gt;&adult_mode=include&mode=whitecube_search&p=<page&gt;&start_page=<start_page&gt;&tt=<token&gt;
+
+- Search Mode:
+  - s_tag_full
+
+- ImageList = //div[@class='item-container _work-item-container portrait ']
+  - ImageId = //div[@class='item-container _work-item-container portrait ']/@data-entry-id
+  - Bookmark Count = //div[@class='item-container _work-item-container portrait ']//div[@class='status-container']/span/text()
+  - image-response-count = //div[@class='item-container _work-item-container portrait ']//div[@class='_context-count']/span/text()
+- Available Images = total
+- isLastPage = next_url == null ? true : false;
 
 - Sample Response
 ```javascript
