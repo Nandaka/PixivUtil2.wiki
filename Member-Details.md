@@ -7,6 +7,57 @@ Endpoint = https://www.pixiv.net/whitecube/user/<artist_id&gt;
 - Artist Token = not available?
 - Total Images = //div[@class='_portfolio-container']//nav[@class='_tab-navigation tack-to-header']//a[@class='item current']//span/text()
 
+- Alternative = use AppApi
+  - url https://app-api.pixiv.net/v1/user/detail?user_id=<user_id&gt;
+  - Sample Response
+```javascript
+{
+	"user" : {
+		"id" : 13507477,
+		"name" : "B.Bor\u72fc\u5c0f\u53c1er",
+		"account" : "b_bor",
+		"profile_image_urls" : {
+			"medium" : "https:\/\/i3.pixiv.net\/user-profile\/img\/2015\/11\/30\/00\/51\/09\/10179654_dce86c655eef39baaec4282b2f593da2_170.jpg"
+		},
+		"comment" : "\u91ce\u751f\u539f\u753b\u5e08\u4e00\u53ea\uff0c\u4f4e\u4ea7\u5751\u591a\u3002",
+		"is_followed" : false
+	},
+	"profile" : {
+		"webpage" : "http:\/\/weibo.com\/678305398",
+		"gender" : "male",
+		"birth" : "1990-08-30",
+		"region" : "",
+		"job" : "Self-Employed",
+		"total_follow_users" : 6,
+		"total_follower" : 27114,
+		"total_mypixiv_users" : 3,
+		"total_illusts" : 3,
+		"total_manga" : 0,
+		"total_novels" : 0,
+		"total_illust_bookmarks_public" : 1,
+		"background_image_url" : "https:\/\/source.pixiv.net\/common\/images\/bg\/star02.png",
+		"twitter_account" : "",
+		"twitter_url" : null,
+		"is_premium" : true
+	},
+	"workspace" : {
+		"pc" : "",
+		"monitor" : "",
+		"tool" : "",
+		"scanner" : "",
+		"tablet" : "",
+		"mouse" : "",
+		"printer" : "",
+		"desktop" : "",
+		"music" : "",
+		"desk" : "",
+		"chair" : "",
+		"comment" : "",
+		"workspace_image_url" : null
+	}
+}
+```
+
 Endpoint for image list = https://www.pixiv.net/rpc/whitecube/index.php?mode=user_new_unified&id=<member_id&gt;&limit=<limit&gt;&tt=<token&gt;
 
 - Image List = //div[@class='item-container _work-item-container portfolio portrait']/div[@class='contents']
