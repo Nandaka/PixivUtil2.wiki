@@ -1,5 +1,20 @@
 # Member Details
-Endpoint = https://www.pixiv.net/rpc/whitecube/index.php?mode=user_new_unified&id=<member_id&gt;&limit=<limit&gt;&tt=<token&gt;
+Endpoint = https://www.pixiv.net/whitecube/user/<artist_id>
+
+- Artist Id
+- Artist Name
+- Artist Avatar
+- Artist Token
+- Total Images 
+
+Endpoint for image list = https://www.pixiv.net/rpc/whitecube/index.php?mode=user_new_unified&id=<member_id&gt;&limit=<limit&gt;&tt=<token&gt;
+
+- Image List = //div[@class='item-container _work-item-container portfolio portrait']/div[@class='contents']
+  - Image Id = //div[@class='thumbnail-container']/a@data-work-id or //div[@class='thumbnail-container']/a@data-activity-work_id
+  - Image Type = //div[@class='thumbnail-container']/a@data-activity-work_type
+  - Artist Id = //div[@class='badge _tag-container small illust-$imageid']@data-author-id
+  - Bookmark Count = //div[@class='status-container']/span
+- IsLastPage = next_url == null ? true : false
 
 - Sample Response
 ```javascript
