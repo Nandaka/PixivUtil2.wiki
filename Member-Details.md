@@ -1,5 +1,5 @@
 # Member Details
-Endpoint = https://www.pixiv.net/whitecube/user/<artist_id>
+Endpoint = https://www.pixiv.net/whitecube/user/<artist_id&gt;
 
 - Artist Id
 - Artist Name
