@@ -2,10 +2,10 @@
 Endpoint = https://www.pixiv.net/whitecube/user/<artist_id&gt;
 
 - Artist Id
-- Artist Name
-- Artist Avatar
-- Artist Token
-- Total Images 
+- Artist Name = //div[@class='_portfolio-container']//span[@class='user-name']/text()
+- Artist Avatar = //div[@class='_portfolio-container']//span[@class='_user-icon']/@style
+- Artist Token = not available?
+- Total Images = //div[@class='_portfolio-container']//nav[@class='_tab-navigation tack-to-header']//a[@class='item current']//span/text()
 
 Endpoint for image list = https://www.pixiv.net/rpc/whitecube/index.php?mode=user_new_unified&id=<member_id&gt;&limit=<limit&gt;&tt=<token&gt;
 
