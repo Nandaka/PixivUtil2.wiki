@@ -1,8 +1,16 @@
 # Search by Tag
-Endpoint = https://www.pixiv.net/rpc/whitecube/index.php?q=<tag_name&gt;&s_mode=<search_mode&gt;&adult_mode=include&mode=whitecube_search&p=<page&gt;&start_page=<start_page&gt;&tt=<token&gt;
+Endpoint = https://www.pixiv.net/rpc/whitecube/index.php?q=<tag_name&gt;&s_mode=<search_mode&gt;&order=<order&gt;&adult_mode=include&mode=whitecube_search&p=<page&gt;&start_page=<start_page&gt;&tt=<token&gt;
 
-- Search Mode:
+- Order (order)
+  - date
+  - date_d
+  - popular_d
+- Search Mode (s_mode)
   - s_tag_full
+  - s_tc
+  - s_tag
+- Start Date (scd) and End Date (ecd)
+  - in YYYY-MM-DD format
 
 - ImageList = //div[@class='item-container _work-item-container portrait ']
   - ImageId = //div[@class='item-container _work-item-container portrait ']/@data-entry-id
