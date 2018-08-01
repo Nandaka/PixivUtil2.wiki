@@ -4,9 +4,9 @@ You need to be logged in to the website.
 
   Example: https://www.pixiv.net/rpc/get_profile.php?user_ids=27517
 
-  <details><summary>Result</summary>
-
+<details><summary>Result</summary>
 ```javascript
+
 {
 	"error" : false,
 	"message" : "",
@@ -22,13 +22,13 @@ You need to be logged in to the website.
 	]
 }
 ```
-  </details>
+</details>
 
 * User Details = https://app-api.pixiv.net/v1/user/detail?user_id=<user_id>
 
   Example: https://app-api.pixiv.net/v1/user/detail?user_id=27517
 
-  <details><summary>Result</summary>
+<details><summary>Result</summary>
 
 ```javascript
 {
@@ -99,7 +99,7 @@ You need to be logged in to the website.
 
   Example: https://www.pixiv.net/rpc/get_work.php?id=69925083
 
-  <details><summary>Result</summary>
+<details><summary>Result</summary>
 
 ```javascript
 {
@@ -138,7 +138,7 @@ You need to be logged in to the website.
 
   Example: https://www.pixiv.net/ajax/user/27517/illusts?ids[0]=69446451&ids[1]=69204465&ids[2]=69065999
 
-  <details><summary>Result</summary>
+<details><summary>Result</summary>
 
 ```javascript
 {
@@ -177,4 +177,4 @@ You need to be logged in to the website.
 }
 
 ```
-  </details>
+</details>
