@@ -186,3 +186,4 @@ You need to be logged in to the website.
 
   * Illust bookmark data? https://www.pixiv.net/ajax/illust/69925083/bookmarkData
    
+  * User Info: https://www.pixiv.net/ajax/user/27517 
