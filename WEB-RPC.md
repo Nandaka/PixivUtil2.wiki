@@ -178,3 +178,11 @@ You need to be logged in to the website.
 
 ```
 </details>
+
+* other endpoint
+  * Illust details, with other illust ids = https://www.pixiv.net/ajax/illust/<work_id> 
+   
+    Example: https://www.pixiv.net/ajax/illust/69925083
+
+  * Illust bookmark data? https://www.pixiv.net/ajax/illust/69925083/bookmarkData
+   
