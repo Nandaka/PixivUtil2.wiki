@@ -2,9 +2,10 @@ You need to be logged in to the website.
 
 * User Profile = `https://www.pixiv.net/rpc/get_profile.php?user_ids=<user_id>`
 
-Example: https://www.pixiv.net/rpc/get_profile.php?user_ids=27517
+  Example: https://www.pixiv.net/rpc/get_profile.php?user_ids=27517
 
-Result
+<details><summary>Result</summary>
+
 ```javascript
 {
 	"error" : false,
@@ -21,12 +22,14 @@ Result
 	]
 }
 ```
+</details>
 
 * User Details = https://app-api.pixiv.net/v1/user/detail?user_id=<user_id>
 
-Example: https://app-api.pixiv.net/v1/user/detail?user_id=27517
+  Example: https://app-api.pixiv.net/v1/user/detail?user_id=27517
 
-Result:
+<details><summary>Result</summary>
+
 ```javascript
 {
 	"user" : {
@@ -90,12 +93,14 @@ Result:
 	}
 }
 ```
+</details>
 
 * Work Details = https://www.pixiv.net/rpc/get_work.php?id=<work_id>
 
-Example: https://www.pixiv.net/rpc/get_work.php?id=69925083
+  Example: https://www.pixiv.net/rpc/get_work.php?id=69925083
 
-Result
+<details><summary>Result</summary>
+
 ```javascript
 {
 	"error" : false,
@@ -127,3 +132,48 @@ Result
 	}
 }
 ```
+
+* AJAX Illust Details = https://www.pixiv.net/ajax/user/27517/illusts?<array of illust ids>
+
+  Example: https://www.pixiv.net/ajax/user/27517/illusts?ids[0]=69446451&ids[1]=69204465&ids[2]=69065999
+
+<details><summary>Result</summary>
+
+```javascript
+{
+	"error" : false,
+	"message" : "",
+	"body" : {
+		"69446451" : {
+			"id" : "69446451",
+			"title" : "\u602a\u306f\u95c7\u591c\u306b\u8e0a\u308b",
+			"illustType" : 0,
+			"xRestrict" : 0,
+			"url" : "https:\/\/i.pximg.net\/c\/240x240\/img-master\/img\/2018\/06\/29\/00\/08\/49\/69446451_p0_master1200.jpg",
+			"tags" : ["\u30aa\u30ea\u30b8\u30ca\u30eb", "\u72ac\u5f35\u5b50", "\u5341\u4e8c\u751f\u8096", "\u814b", "\u6975\u5f69\u8272\u306e\u9b54\u8853\u5e2b", "\u30b7\u30e7\u30fc\u30c8\u30d1\u30f3\u30c4", "\u3075\u3068\u3082\u3082", "\u30aa\u30ea\u30b8\u30ca\u30eb10000users\u5165\u308a", "\u77ed\u5200"],
+			"userId" : "27517",
+			"width" : 752,
+			"height" : 1100,
+			"pageCount" : 1,
+			"isBookmarkable" : true,
+			"bookmarkData" : null
+		},
+		"69204465" : {
+			"id" : "69204465",
+			"title" : "\u900f\u82b1\u56de\u5eca",
+			"illustType" : 0,
+			"xRestrict" : 0,
+			"url" : "https:\/\/i.pximg.net\/c\/240x240\/img-master\/img\/2018\/06\/13\/00\/08\/18\/69204465_p0_master1200.jpg",
+			"tags" : ["\u30aa\u30ea\u30b8\u30ca\u30eb", "\u6c34\u4e2d", "\u9752", "\u30d5\u30a1\u30f3\u30bf\u30b8\u30fc", "\u9b5a", "\u91d1\u9aea\u78a7\u773c", "\u30aa\u30ea\u30b8\u30ca\u30eb10000users\u5165\u308a", "\u91d1\u9aea\u30ed\u30f3\u30b0", "\u900f\u660e\u611f", "\u900f\u3051\u30b9\u30ab\u30fc\u30c8"],
+			"userId" : "27517",
+			"width" : 919,
+			"height" : 1300,
+			"pageCount" : 1,
+			"isBookmarkable" : true,
+			"bookmarkData" : null
+		}
+	}
+}
+
+```
+</details>
