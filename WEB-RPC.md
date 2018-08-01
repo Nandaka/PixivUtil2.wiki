@@ -1,8 +1,9 @@
 You need to be logged in to the website.
 
-* User Profile = `https://www.pixiv.net/rpc/get_profile.php?user_ids=<user_id>`
+## User Profile
+`https://www.pixiv.net/rpc/get_profile.php?user_ids=<user_id>`
 
-  Example: https://www.pixiv.net/rpc/get_profile.php?user_ids=27517
+Example: https://www.pixiv.net/rpc/get_profile.php?user_ids=27517
 
 <details><summary>Result</summary>
 ```javascript
@@ -24,9 +25,10 @@ You need to be logged in to the website.
 ```
 </details>
 
-* User Details = https://app-api.pixiv.net/v1/user/detail?user_id=<user_id>
+## User Details
+`https://app-api.pixiv.net/v1/user/detail?user_id=<user_id>`
 
-  Example: https://app-api.pixiv.net/v1/user/detail?user_id=27517
+Example: https://app-api.pixiv.net/v1/user/detail?user_id=27517
 
 <details><summary>Result</summary>
 
@@ -95,9 +97,10 @@ You need to be logged in to the website.
 ```
 </details>
 
-* Work Details = https://www.pixiv.net/rpc/get_work.php?id=<work_id>
+## Work Details
+`https://www.pixiv.net/rpc/get_work.php?id=<work_id>`
 
-  Example: https://www.pixiv.net/rpc/get_work.php?id=69925083
+Example: https://www.pixiv.net/rpc/get_work.php?id=69925083
 
 <details><summary>Result</summary>
 
@@ -134,9 +137,11 @@ You need to be logged in to the website.
 ```
   </details>
 
-* AJAX Illust Details = https://www.pixiv.net/ajax/user/27517/illusts?<array of illust ids>
 
-  Example: https://www.pixiv.net/ajax/user/27517/illusts?ids[0]=69446451&ids[1]=69204465&ids[2]=69065999
+## AJAX Illust Details
+`https://www.pixiv.net/ajax/user/27517/illusts?<array of illust ids>`
+
+Example: https://www.pixiv.net/ajax/user/27517/illusts?ids[0]=69446451&ids[1]=69204465&ids[2]=69065999
 
 <details><summary>Result</summary>
 
@@ -179,11 +184,13 @@ You need to be logged in to the website.
 ```
 </details>
 
-* other endpoint
-  * Illust details, with other illust ids = https://www.pixiv.net/ajax/illust/<work_id> 
+## Other Endpoint
+* Illust details, with other illust ids = https://www.pixiv.net/ajax/illust/<work_id> 
    
     Example: https://www.pixiv.net/ajax/illust/69925083
 
-  * Illust bookmark data? https://www.pixiv.net/ajax/illust/69925083/bookmarkData
+* Illust bookmark data? https://www.pixiv.net/ajax/illust/69925083/bookmarkData
    
-  * User Info: https://www.pixiv.net/ajax/user/27517 
+* User Info: https://www.pixiv.net/ajax/user/27517
+
+anyone know any endpoint that will list the works id?
