@@ -90,3 +90,40 @@ Result:
 	}
 }
 ```
+
+* Work Details = https://www.pixiv.net/rpc/get_work.php?id=<work_id>
+
+Example: https://www.pixiv.net/rpc/get_work.php?id=69925083
+
+Result
+```javascript
+{
+	"error" : false,
+	"message" : "",
+	"body" : {
+		"illust" : {
+			"illust_id" : "69925083",
+			"illust_user_id" : "27517",
+			"illust_title" : "\u611b\u3068\u5e0c\u671b\u306e\u7269\u8a9e",
+			"illust_ext" : "png",
+			"illust_width" : "512",
+			"illust_height" : "875",
+			"illust_restrict" : "0",
+			"illust_x_restrict" : "0",
+			"illust_create_date" : "2018-07-30 00:05:46",
+			"illust_upload_date" : "2018-07-30 00:05:46",
+			"illust_server_id" : "3",
+			"illust_hash" : null,
+			"illust_type" : "0",
+			"illust_sanity_level" : 2,
+			"illust_book_style" : "0",
+			"illust_page_count" : "1",
+			"user_account" : "fuzichoco",
+			"user_name" : "\u85e4\u539f",
+			"url" : "https:\/\/i.pximg.net\/c\/150x150\/img-master\/img\/2018\/07\/30\/00\/05\/46\/69925083_p0_master1200.jpg",
+			"href" : "https:\/\/www.pixiv.net\/member_illust.php?mode=medium\u0026illust_id=69925083"
+		},
+		"novel" : false
+	}
+}
+```
