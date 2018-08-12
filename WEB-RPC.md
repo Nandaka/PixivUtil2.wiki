@@ -973,5 +973,3 @@ https://www.pixiv.net/ajax/user/1039353/illusts/bookmarks?tag=&offset=0&limit=24
 * Illust bookmark data? https://www.pixiv.net/ajax/illust/69925083/bookmarkData
    
 * User Info: https://www.pixiv.net/ajax/user/27517
-
-anyone know any endpoint that will list the works id?
