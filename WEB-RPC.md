@@ -586,7 +586,7 @@ Example: https://www.pixiv.net/ajax/user/1039353/profile/all
 ```
 </details>
 
-## AJAX Artist Illusts
+## AJAX Artist's Bookmarks
 `https://www.pixiv.net/ajax/user/<member_id>/illusts/bookmarks?tag=&offset=0&limit=24&rest=show`
 
 https://www.pixiv.net/ajax/user/1039353/illusts/bookmarks?tag=&offset=0&limit=24&rest=show
