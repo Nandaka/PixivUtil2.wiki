@@ -187,7 +187,7 @@ Example: https://www.pixiv.net/ajax/user/27517/illusts?ids[0]=69446451&ids[1]=69
 ## AJAX Artist Illusts
 `https://www.pixiv.net/ajax/user/<member_id>/profile/all`
 
-Note that the work type are separated.
+Note that the work type are separated, use `https://www.pixiv.net/ajax/user/<member_id>/illustmanga/tag/<tag_name>?offset=0&limit=24` for search by tags
 
 Example: https://www.pixiv.net/ajax/user/1039353/profile/all
 <details><summary>Result</summary>
