@@ -12,10 +12,10 @@ Welcome to the PixivUtil2 wiki!
    There are 2 Option available:
    a. Download the executable version from the [releases page](https://github.com/Nandaka/PixivUtil2/releases).
    b. Run from source code:
-      1. Download and install latest Python 2.7 from http://www.python.org/
+      1. Download and install latest Python 3.8 from http://www.python.org/ (32-bit version is recommended due to library compatibility).
       2. Download the source code and extract it on some folder (e.g. ```c:\pixivutil```)
       3. Download the required library:
-         1. Open ```cmd``` window and navigate to where you install the python, and go to the script folder (e.g. ```C:\Python27\Scripts```)
+         1. Open ```cmd``` window and navigate to where you install the python, and go to the script folder (e.g. ```C:\Python38\Scripts```)
          2.  run: ```pip install -r c:\pixivutil\requirements.txt```
       4. Run the ```PixivUtil2.py``` by double clicking it or from ```cmd``` using ```python.exe c:\pixivutil\PixivUtil2.py```
 
