@@ -77,10 +77,47 @@
                 "useTagsAsDir": true,                
                 "rootDirectory": "d:/test/"
             }
+        },
+        "job-3-tags-download-by-member": {
+            "enabled": true,
+            "job_type": "3",
+            "tags": "島風",
+            "start_page": 1,
+            "end_page": 0,
+            "wildcard": true,
+            "title_caption": false,
+            "start_date": "2020-01-01",
+            "end_date": "2020-01-31",
+            "member_id": 63681,
+            "bookmark_count": 100,
+            "oldest_first": true,
+            "type_mode": "a",
+            "option": {
+                "filenameFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
+                "filenameMangaFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
+                "filenameInfoFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
+                "filenameMangaInfoFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
+                "avatarNameFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
+                "useTagsAsDir": true,                
+                "rootDirectory": "d:/test/"
+            }
         }
     }
 }
 ```
+# About `job_type`
+- `1` = Handle option **1** and **11 ** from main menu, support single or multiple artists.
+   Also cover option **4** by using this list.
+  - member_ids = for multiple artists, takes priority.
+  - member_id = for single artist.
+  - from_bookmark = set true to download from the artist's bookmarks instead (option **11**).
+- `2` = Handle option **2** from main menu, support single or multiple image ids.
+  - image_ids = for multiple image ids, takes priority.
+  - image_id = for single image id.
+- `3` = Handle option **3**, **9**, and **10** from main menu.
+   Also cover option **7** by using this list.
+  - member_id = enter the member id for option **10**, takes priority.
+  - title_caption = set to true to download based on title/caption (option 9)
 
 # About option
 - `useTagsAsDir` only work for `job_type` = 3
