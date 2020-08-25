@@ -17,7 +17,8 @@
                 "filenameInfoFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
                 "filenameMangaInfoFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
                 "avatarNameFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "rootDirectory": "d:/test/"
+                "rootDirectory": "d:/test/",
+                "extensionFilter": "ugoira|png"
             }
         },
         "job-1-member-id-with-tags": {
@@ -120,4 +121,15 @@
   - title_caption = set to true to download based on title/caption (option 9)
 
 # About option
+In general, all job option available for every job type with some exception. Available option:
+- `filenameFormat` temporarily overwrite the settings in `config.ini` for given job.
+- `filenameMangaFormat' temporarily overwrite the settings in `config.ini` for given job.
+- `filenameInfoFormat` temporarily overwrite the settings in `config.ini` for given job.
+- `filenameMangaInfoFormat` temporarily overwrite the settings in `config.ini` for given job.
+- `avatarNameFormat` temporarily overwrite the settings in `config.ini` for given job.
+- `rootDirectory` temporarily overwrite the settings in `config.ini` for given job.
+- `r18mode` temporarily overwrite the settings in `config.ini` for given job.
+- `extensionFilter` apply to all job type. 
+   Using regex for matching, remove it if you want to download all files.
+   Separate each extension using `|`. For example, `png|zip|ugoira|jpg`
 - `useTagsAsDir` only work for `job_type` = 3
