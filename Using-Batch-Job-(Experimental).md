@@ -130,6 +130,6 @@ In general, all job option available for every job type with some exception. Ava
 - `rootDirectory` temporarily overwrite the settings in `config.ini` for given job.
 - `r18mode` temporarily overwrite the settings in `config.ini` for given job.
 - `extensionFilter` apply to all job type. 
-   Using [regex](https://docs.python.org/3.8/library/re.html#regular-expression-syntax)for matching, remove it if you want to download all files.
+   Using [regex](https://docs.python.org/3.8/library/re.html#regular-expression-syntax) for matching, remove it if you want to download all files.
    Separate each extension using `|`. For example, `png|zip|ugoira|jpg`
 - `useTagsAsDir` only work for `job_type` = 3
