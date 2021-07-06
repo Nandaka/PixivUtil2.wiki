@@ -9,5 +9,5 @@
 1. Get Visual Studio Code here: https://code.visualstudio.com/
 2. Install the required Extensions:
    1. ms-python.python
-3. Install Flake8 as the linter.
+3. Install `flake8` and/or `pycodestyle` as the linter.
    1. Configure to ignore E501,E128,E127
