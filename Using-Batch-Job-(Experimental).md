@@ -4,6 +4,79 @@
 ```json
 {
     "jobs": {
+        "job-3-marine": {
+            "enabled": true,
+            "job_type": "3",
+            "tags": "宝鐘マリン",
+            "start_page": 1,
+            "end_page": 0,
+            "wildcard": true,
+            "title_caption": false,
+            "bookmark_count": 1000,
+            "oldest_first": true,
+            "type_mode": "a",
+            "option": {
+                "filenameFormat": "%searchTags%/%member_id% %urlFilename% - %title%",
+                "filenameMangaFormat": "%searchTags%/%member_id% %urlFilename% - %title%",
+                "filenameInfoFormat": "%searchTags%/%member_id% %urlFilename% - %title%",
+                "filenameMangaInfoFormat": "%searchTags%/%member_id% %urlFilename% - %title%",
+                "avatarNameFormat": "%searchTags%/%member_id% %urlFilename% - %title%",
+                "useTagsAsDir": false,                
+                "rootDirectory": "z:/test/"
+            }
+        },
+        "job-1-member-id-all": {
+            "enabled": false,
+            "job_type": "1",
+            "member_id": 1793569,
+            "start_page": 1,
+            "end_page": 0,
+            "from_bookmark": false,
+            "option": {
+                "filenameFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameMangaFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameInfoFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameMangaInfoFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "avatarNameFormat": "",
+                "rootDirectory": "D:\\Temp\\Pixiv2\\",
+                "r18mode": false,
+                "extensionFilter": "ugoira|png|jpg"
+            }
+        },
+        "job-1-member-id-r18": {
+            "enabled": false,
+            "job_type": "1",
+            "member_id": 660275,
+            "start_page": 1,
+            "end_page": 0,
+            "from_bookmark": false,
+            "option": {
+                "filenameFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameMangaFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameInfoFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameMangaInfoFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "avatarNameFormat": "",
+                "rootDirectory": "D:\\Temp\\Pixiv2\\",
+                "r18mode": true
+            }
+        },
+        "job-1-member-id-r182": {
+            "enabled": false,
+            "job_type": "1",
+            "member_id": 14095911,
+            "start_page": 1,
+            "end_page": 0,
+            "from_bookmark": false,
+            "option": {
+                "filenameFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameMangaFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameInfoFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "filenameMangaInfoFormat": "%searchTags%\\%member_id% %member_token%\\%R-18% %urlFilename% - %title%",
+                "avatarNameFormat": "",
+                "rootDirectory": "D:\\Temp\\Pixiv2\\",
+                "r18mode": true
+            }
+        },
         "job-1-member-id-no-tags": {
             "enabled": false,
             "job_type": "1",
@@ -12,17 +85,16 @@
             "end_page": 0,
             "from_bookmark": false,
             "option": {
-                "filenameFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "filenameMangaFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "filenameInfoFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "filenameMangaInfoFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "avatarNameFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "rootDirectory": "d:/test/",
-                "extensionFilter": "ugoira|png"
+                "filenameFormat": "%searchTags%/%member_id% %member_token%/%R-18% %urlFilename% - %title%",
+                "filenameMangaFormat": "%searchTags%/%member_id% %member_token%/%R-18% %urlFilename% - %title%",
+                "filenameInfoFormat": "%searchTags%/%member_id% %member_token%/%R-18% %urlFilename% - %title%",
+                "filenameMangaInfoFormat": "%searchTags%/%member_id% %member_token%/%R-18% %urlFilename% - %title%",
+                "avatarNameFormat": "%searchTags%/%member_id% %member_token%/%R-18% %urlFilename% - %title%",
+                "rootDirectory": "d:/test/"
             }
         },
         "job-1-member-id-with-tags": {
-            "enabled": false,
+            "enabled": true,
             "job_type": "1",
             "member_id": 5375435,
             "start_page": 1,
@@ -46,18 +118,18 @@
         "job-2-single-image": {
             "enabled": false,
             "job_type": "2",
-            "image_id": 54973381,
+            "image_id": 54973381
         },
         "job-2-multi-images": {
             "enabled": false,
             "job_type": "2",
-            "image_ids": [73988118, 57959650, 78942244],
+            "image_ids": [73988118, 57959650, 78942244, 80247847, 81157603],
             "option": {
                 "rootDirectory": "d:/test/"
             }
         },
         "job-3-tags-download": {
-            "enabled": true,
+            "enabled": false,
             "job_type": "3",
             "tags": "島風",
             "start_page": 1,
@@ -66,31 +138,7 @@
             "title_caption": false,
             "start_date": "2020-01-01",
             "end_date": "2020-01-31",
-            "bookmark_count": 100,
-            "oldest_first": true,
-            "type_mode": "a",
-            "option": {
-                "filenameFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "filenameMangaFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "filenameInfoFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "filenameMangaInfoFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "avatarNameFormat": "%artist% (%member_id%)/%urlFilename% - %title%",
-                "useTagsAsDir": true,                
-                "rootDirectory": "d:/test/"
-            }
-        },
-        "job-3-tags-download-by-member": {
-            "enabled": true,
-            "job_type": "3",
-            "tags": "島風",
-            "start_page": 1,
-            "end_page": 0,
-            "wildcard": true,
-            "title_caption": false,
-            "start_date": "2020-01-01",
-            "end_date": "2020-01-31",
-            "member_id": 63681,
-            "bookmark_count": 100,
+            "bookmark_count": 0,
             "oldest_first": true,
             "type_mode": "a",
             "option": {
