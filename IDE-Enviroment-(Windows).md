@@ -1,7 +1,8 @@
 # General Preparation
-1. Download and install latest Python 3.9 (or latest version) from http://www.python.org/ (32-bit version is recommended due to library compatibility).
+1. Download and install latest Python 3.9 (or latest version) from http://www.python.org/
+   - XMP support require 64-bit due to library limitation
 1. Download the [source code](https://github.com/Nandaka/PixivUtil2/archive/master.zip) and extract it on some folder (e.g. c:\pixivutil)
-1. Open cmd window and navigate to where you install the python, and go to the script folder (e.g. C:\Python38\Scripts).
+1. Open cmd window and navigate to where you install the python, and go to the script folder (e.g. C:\Python\Scripts).
 1. Run: `pip install -r c:\pixivutil\requirements.txt` to download the required library.
 1. Run the `PixivUtil2.py` by double clicking it or from cmd using `python.exe c:\pixivutil\PixivUtil2.py`.
 
