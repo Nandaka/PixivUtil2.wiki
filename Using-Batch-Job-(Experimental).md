@@ -158,16 +158,17 @@
 # About `job_type`
 - `1` = Handle option **1** and **11 ** from main menu, support single or multiple artists.
    Also cover option **4** by using this list.
-  - member_ids = for multiple artists, takes priority.
-  - member_id = for single artist.
-  - from_bookmark = set true to download from the artist's bookmarks instead (option **11**).
+  - `member_ids` = for multiple artists, takes priority.
+  - `member_id` = for single artist.
+  - `from_bookmark` = set true to download from the artist's bookmarks instead (option **11**).
 - `2` = Handle option **2** from main menu, support single or multiple image ids.
-  - image_ids = for multiple image ids, takes priority.
-  - image_id = for single image id.
+  - `image_ids` = for multiple image ids, takes priority.
+  - `image_id` = for single image id.
 - `3` = Handle option **3**, **9**, and **10** from main menu.
    Also cover option **7** by using this list.
-  - member_id = enter the member id for option **10**, takes priority.
-  - title_caption = set to true to download based on title/caption (option 9)
+  - `member_id` = enter the member id for option **10**, takes priority.
+  - `title_caption` = set to true to download based on title/caption (option 9)
+  - `sort_order` = you can use this if you are using premium account ('date_d', 'date', 'popular_d', 'popular_male_d', 'popular_female_d'), else use `oldest_first` instead.
 
 # About option
 In general, all job option available for every job type with some exception. Available option:
