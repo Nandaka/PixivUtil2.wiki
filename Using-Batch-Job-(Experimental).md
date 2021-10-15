@@ -13,7 +13,7 @@
             "wildcard": true,
             "title_caption": false,
             "bookmark_count": 1000,
-            "oldest_first": true,
+            "sort_order": "date_d", // if your account is premium, else use "oldest_first": true
             "type_mode": "a",
             "option": {
                 "filenameFormat": "%searchTags%/%member_id% %urlFilename% - %title%",
