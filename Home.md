@@ -4,7 +4,7 @@ Welcome to the PixivUtil2 wiki!
 1. Extract the archive and add your username and password in `config.ini` at `[Authentication]` section.
    This is still required for Fanbox oAuth. If `config.ini` doesn't exists, just run the `PixivUtil2.exe` or `PixivUtil2.py` (if you run from source code) at least 1 time to auto-generate it.
 
-   ![image](https://user-images.githubusercontent.com/836867/183610525-22780be4-5e02-44dc-9a8c-0bfbdb572fed.png)
+
 
 2. Open your browser (I'm using Chrome) and login to your pixiv account.
    After log in, it will automatically forward you to the main page. I'm using English language (It is accessible by clicking the down arrow next your profile pic in the main page).
