@@ -1,10 +1,19 @@
-# General Preparation
-1. Download and install latest Python 3.9 (or latest version) from http://www.python.org/
-   - XMP support require 64-bit due to library limitation
-1. Download the [source code](https://github.com/Nandaka/PixivUtil2/archive/master.zip) and extract it on some folder (e.g. c:\pixivutil)
-1. Open cmd window and navigate to where you install the python, and go to the script folder (e.g. C:\Python\Scripts).
-1. Run: `pip install -r c:\pixivutil\requirements.txt` to download the required library.
-1. Run the `PixivUtil2.py` by double clicking it or from cmd using `python.exe c:\pixivutil\PixivUtil2.py`.
+# Running in Windows with uv:
+1. Install Git using powershell
+   `winget install --id Git.Git -e --source winget`
+2. Install uv using powershell
+   `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
+3. Close and re-open the terminal/powershell window.
+4. Clone the repositories
+   `git clone https://github.com/Nandaka/PixivUtil2.git`
+5. CD to the created folder
+   cd PixivUtil2`
+6. Create venv
+   `uv venv`
+7. Sync the dependencies
+   `uv sync`
+8. Run the script
+   `uv run .\PixivUtil2.py`
 
 # Visual Studio Code
 1. Get Visual Studio Code here: https://code.visualstudio.com/
